@@ -1,0 +1,85 @@
+<html>
+    <head>
+        <title>{{title}}</title>
+        <style>
+            .main{
+                 with:100px;
+                 background-color:red;
+                 color:white;
+                 padding: 25px;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="main">{{bdata}}</div>
+        <ul><li>{{courceList}}</li></ul>
+        
+        <ul>{% for lst in courceList %}
+            <li>{{forloop.counter}}.{{lst}}</li>
+            {% empty %}
+            {% endfor %}
+        </ul>
+    
+        {% for n in courceList %}
+        <div>{{n}}</div>
+        {% endfor %}
+        <ol>
+            {% for i in courceList %}
+            <li>{{ forloop.revcounter}}.{{i}}</li>
+            {% endfor %}
+        </ol>
+        
+        {% for i in courceList %}
+        <div> {{ forloop.revcounter0}}.{{i}}</div>
+        {% endfor %}
+        <ul>
+            {% for x in courceList%}
+            <li>{{forloop.first}}.{{x}}</li>
+            {% endfor %}
+        </ul>
+        <table border="2", cellpadding="5">
+            
+            <tr>
+                <th>Name</th>
+                <th>Cource_Name</th>
+                <th>Cource_Fee</th>
+            </tr>
+            {% for data in cources %}
+            <tr>
+                
+                <td>{{data.Name}}</td>
+                <td>{{data.cource_name}}</td>
+                <td>{{data.cource_fee}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <br>
+        <table style="background-color:green;color:white;border:2px solid #e53935;padding:12px;">
+            
+                <thead>
+                    <tr>
+                        <th>Seri number</th>
+                        <th>Cources</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>php</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>java</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>python</td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        
+    </body>
+</html>
