@@ -27,11 +27,11 @@
         <ol>
             {% for i in courceList %}
             <li>{{ forloop.revcounter}}.{{i}}</li>
-            {% endfor %}
+            {% endfor %}s
         </ol>
         
-        {% for i in courceList %}
-        <div> {{ forloop.revcounter0}}.{{i}}</div>
+        {% for a in courceList %}
+        <div> {{ forloop.revcounter0}}.{{a}}</div>
         {% endfor %}
         <ul>
             {% for x in courceList%}
@@ -53,7 +53,28 @@
                 <td>{{data.cource_fee}}</td>
             </tr>
             {% endfor %}
+
         </table>
+        <br>
+        {% for d in digits %} 
+
+            {% if d > 70 %}
+            <div>{{d}}</div>
+            {% endif %}
+        {% endfor %}
+        <br>
+        {% if digit|length > 0 %}
+
+            {% for b in digit %} 
+
+                {% if b > 70 %}
+                <div>{{b}}</div>
+                {% endif %}
+                
+            {% endfor %}
+        {% else %}
+            no data found
+        {% endif %}
         <br>
         <table style="background-color:green;color:white;border:2px solid #e53935;padding:12px;">
             

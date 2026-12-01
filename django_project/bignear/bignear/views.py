@@ -11,9 +11,10 @@ def homePage(request):
             {"Name":"Dineshwar","cource_name":"ruby","cource_fee":500},
             {"Name":"Ravinder","cource_name":"C++","cource_fee":700},
             {"Name":"Alock Raj","cource_name":"JAVA","cource_fee":800},
-                   
-
-        ]  
+        
+            ], 
+        "digits":[50,60,70,80,90,100], 
+        "digit":[]
     }
     return render(request,"index.html",data)
 
