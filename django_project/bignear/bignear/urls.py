@@ -21,8 +21,9 @@ from bignear import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('',views.homePage),
-    path('about-us/',views.aboutUS),
-    path('contact-us/',views.contactUS),
+    path('aboutUs/',views.aboutUS),
+    path("contactUs/",views.contactus),
+    path('carrier/',views.carrier),
    
     path('cource/',views.cource),
    # path('cource/<int:cource_id>',views.courceDetails),

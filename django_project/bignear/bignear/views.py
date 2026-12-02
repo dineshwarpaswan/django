@@ -19,11 +19,13 @@ def homePage(request):
     return render(request,"index.html",data)
 
 def aboutUS(request):
-    return HttpResponse("<b>wellcome aboutUs to bignear page</b>")
+    return render(request,"about.html")
 
-def contactUS(request):
-    return HttpResponse("This contact us page")
+def contactus(request):
+    return render(request,"contactus.html")
 
+def carrier(request):
+    return HttpResponse("<h1>This is Carreir  page</h1>")
 
 
 def cource(request):
